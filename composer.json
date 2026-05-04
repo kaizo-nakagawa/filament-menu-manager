@@ -1,53 +1,44 @@
 {
-    "name": ":vendor_slug/:package_slug",
-    "description": ":package_description",
+    "name": "kaizo-nakagawa/filament-menu-manager",
+    "description": "A filament plugin for creating and managing menus",
     "keywords": [
-        ":vendor_name",
+        "kaizo-nakagawa",
         "laravel",
-        ":package_slug"
+        "filament-menu-manager"
     ],
-    "homepage": "https://github.com/:vendor_slug/:package_slug",
+    "homepage": "https://github.com/kaizo-nakagawa/filament-menu-manager",
     "support": {
-        "issues": "https://github.com/:vendor_slug/:package_slug/issues",
-        "source": "https://github.com/:vendor_slug/:package_slug"
+        "issues": "https://github.com/kaizo-nakagawa/filament-menu-manager/issues",
+        "source": "https://github.com/kaizo-nakagawa/filament-menu-manager"
     },
     "license": "MIT",
     "authors": [
         {
-            "name": ":author_name",
-            "email": "author@domain.com",
+            "name": "Kaizo Nakagawa",
+            "email": "kaizo.kn@gmail.com",
             "role": "Developer"
         }
     ],
     "require": {
-        "php": "^8.1",
-        "filament/filament": "^3.0",
-        "filament/forms": "^3.0",
-        "filament/tables": "^3.0",
+        "php": "^8.4",
+        "filament/filament": "^4.0||^5.0",
         "spatie/laravel-package-tools": "^1.15.0"
     },
     "require-dev": {
-        "laravel/pint": "^1.0",
-        "nunomaduro/collision": "^7.9",
-        "nunomaduro/larastan": "^2.0.1",
-        "orchestra/testbench": "^8.0",
-        "pestphp/pest": "^2.1",
-        "pestphp/pest-plugin-arch": "^2.0",
+        "orchestra/testbench": "^9.0",
+        "pestphp/pest": "^2.0",
         "pestphp/pest-plugin-laravel": "^2.0",
-        "phpstan/extension-installer": "^1.1",
-        "phpstan/phpstan-deprecation-rules": "^1.0",
-        "phpstan/phpstan-phpunit": "^1.0",
-        "spatie/laravel-ray": "^1.26"
+        "laravel/pint": "^1.0"
     },
     "autoload": {
         "psr-4": {
-            "VendorName\\Skeleton\\": "src/",
-            "VendorName\\Skeleton\\Database\\Factories\\": "database/factories/"
+            "KaizoNakagawa\\FilamentMenuManager\\": "src/",
+            "KaizoNakagawa\\FilamentMenuManager\\Database\\Factories\\": "database/factories/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "VendorName\\Skeleton\\Tests\\": "tests/"
+            "KaizoNakagawa\\FilamentMenuManager\\Tests\\": "tests/"
         }
     },
     "scripts": {
@@ -67,10 +58,10 @@
     "extra": {
         "laravel": {
             "providers": [
-                "VendorName\\Skeleton\\SkeletonServiceProvider"
+                "KaizoNakagawa\\FilamentMenuManager\\FilamentMenuManagerServiceProvider"
             ],
             "aliases": {
-                "Skeleton": "VendorName\\Skeleton\\Facades\\Skeleton"
+                "FilamentMenuManager": "KaizoNakagawa\\FilamentMenuManager\\Facades\\FilamentMenuManager"
             }
         }
     },

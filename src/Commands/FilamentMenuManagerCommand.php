@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace KaizoNakagawa\FilamentMenuManager\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class FilamentMenuManagerCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'filament-menu-manager';
 
     public $description = 'My command';
 
